@@ -1,0 +1,15 @@
+<h2>Patient Login</h2>
+
+{% for message in messages %}
+<p style="color:red">{{ message }}</p>
+{% endfor %}
+
+<form method="POST">
+    {% csrf_token %}
+    Username: <input type="text" name="username"><br><br>
+    Password: <input type="password" name="password"><br><br>
+    <button type="submit">Login</button>
+</form>
+
+<a href="/accounts/register/">New user? Register</a>
+

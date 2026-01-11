@@ -1,0 +1,6 @@
+<h2>Disease Summary</h2>
+<ul>
+{% for d in data %}
+  <li>{{ d.result }} : {{ d.total }}</li>
+{% endfor %}
+</ul>
